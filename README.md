@@ -1,7 +1,5 @@
 # Competitive Programming
 
-ICPC SWERC 2026: 29th of 156 teams (team O(tn)) · Italian Olympiad in Informatics: silver medal (2024)
-
 A collection of competitive programming solutions, algorithms, data structures, and problem-solving notes written primarily in **C++**.
 
 The repository documents my progression through competitive programming, from individual online judge problems to reusable implementations of fundamental algorithms and data structures.
@@ -66,15 +64,6 @@ Current topics include:
 * String Algorithms
 
 These implementations are intended to be reusable references rather than solutions to a single online judge problem.
-
----
-
-## 📖 Books I studied
-
-* *Introduction to Algorithms*, Cormen, Leiserson, Rivest, Stein
-* *Competitive Programming 4*, Halim, Halim, Effendy
-* [*Competitive Programmer's Handbook*](https://cses.fi/book/book.pdf), Laaksonen
-* *Principles of Algorithmic Problem Solving*, Sannemo
 
 ---
 
