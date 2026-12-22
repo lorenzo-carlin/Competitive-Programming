@@ -1,5 +1,20 @@
 # ============================================================
 
+# Executables without extension
+
+# ============================================================
+
+# Ignore every extensionless file, except the ones listed here.
+# Keep this block at the top: the rules below must be able to override it.
+
+*
+!*/
+!*.*
+!LICENSE
+!makefile
+
+# ============================================================
+
 # C++ / CMake build artifacts
 
 # ============================================================
@@ -154,3 +169,19 @@ test_output/
 input.txt
 output.txt
 
+# ============================================================
+
+# Books and study material
+
+# ============================================================
+
+*.pdf
+*.epub
+
+# ============================================================
+
+# Editor backup copies
+
+# ============================================================
+
+*safeBackup*
